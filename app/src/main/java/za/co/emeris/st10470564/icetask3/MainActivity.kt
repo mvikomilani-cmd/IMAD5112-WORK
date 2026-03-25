@@ -20,7 +20,7 @@ class MainActivity : AppCompatActivity() {
         val calculateButton = findViewById<Button>(R.id.calculateButton)
         val resultText = findViewById<TextView>(R.id.resultText)
 
-        // 2. Log some initial data as you had before
+        // 2. Log initial data
         val name = "smalls"
         Log.v(TAG, "Player Name: $name")
 
@@ -47,7 +47,7 @@ class MainActivity : AppCompatActivity() {
 
                 resultText.text = output
             } else {
-                // This is the 'else' that was causing the error before
+
                 resultText.text = "Please enter your age"
             }
         }
